@@ -1,0 +1,113 @@
+* {
+  font-family: "Inter", "Cantarell", sans-serif;
+}
+
+window, .app-shell {
+  background: #111015;
+  color: #f4edf2;
+}
+
+.sidebar {
+  background: #19151d;
+  padding: 28px 18px;
+  border-right: 1px solid #302733;
+}
+
+.brand {
+  color: #f5b4d5;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 2px;
+}
+
+.eyebrow {
+  color: #a99ba8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.nav-button {
+  background: transparent;
+  color: #c9bdc8;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 14px;
+  text-align: left;
+}
+
+.nav-button:hover, .secondary-button:hover {
+  background: #342536;
+  color: #ffffff;
+}
+
+.page {
+  background: #111015;
+}
+
+.page-title {
+  color: #fff6fb;
+  font-size: 30px;
+  font-weight: 750;
+}
+
+.muted {
+  color: #a99eaa;
+  font-size: 13px;
+}
+
+.panel {
+  background: #1b1720;
+  border: 1px solid #332936;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.section-title {
+  color: #f5b4d5;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.stats {
+  color: #e9dfe8;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.toggle-row {
+  padding: 9px 2px;
+  color: #eee5ed;
+}
+
+scale trough {
+  background: #39303c;
+  min-height: 7px;
+  border-radius: 99px;
+}
+
+scale highlight {
+  background: #e99bc4;
+  border-radius: 99px;
+}
+
+scale slider {
+  background: #fff0f8;
+  border: 2px solid #e99bc4;
+  min-width: 16px;
+  min-height: 16px;
+}
+
+switch:checked slider {
+  background: #f5b4d5;
+}
+
+.secondary-button {
+  background: #29212d;
+  color: #f1e8f0;
+  border: 1px solid #443448;
+  border-radius: 10px;
+  padding: 10px 14px;
+}

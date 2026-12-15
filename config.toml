@@ -1,0 +1,29 @@
+[features]
+audio = true
+brightness = true
+wifi = true
+bluetooth = true
+dnd = true
+night_light = true
+power_profile = true
+media = true
+system_stats = true
+power_actions = true
+
+[commands]
+terminal = "kitty"
+lock = "hyprlock"
+night_light_start = "systemctl --user start hyprsunset.service"
+night_light_stop = "systemctl --user stop hyprsunset.service"
+dnd_toggle = "swaync-client -d"
+
+[hooks]
+pre_theme = []
+post_theme = []
+
+custom_actions = [
+    "kitty -e btop",
+    "kitty -e nmtui",
+]
+
+poll_interval_ms = 3000
